@@ -76,10 +76,17 @@
             ],
             "tsConfig": "tsconfig.spec.json",
             "assets": [
-              {
-                "glob": "**/*",
-                "input": "public"
-              }
+             {
+    "glob": "**/*",
+    "input": "src/assets",
+    "output": "/assets"
+  },
+  {
+    "glob": "**/*",
+    "input": "public",
+    "output": "/"
+  }
+
             ],
             "styles": [
               "src/styles.css"
@@ -88,5 +95,8 @@
         }
       }
     }
+  },
+  "cli": {
+    "analytics": "0a113531-a91e-4805-89c6-d08df00d2e88"
   }
 }
